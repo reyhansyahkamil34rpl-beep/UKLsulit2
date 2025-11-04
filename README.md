@@ -33,6 +33,6 @@ Hasil penjumlahan matriks:
 4    7
 7    6
 
-✅ Kesimpulan
-
+Kesimpulan
 Program ini mempermudah proses penjumlahan matriks dengan menggunakan input dari pengguna dan menampilkan hasil secara otomatis.
+<img width="321" height="490" alt="image" src="https://github.com/user-attachments/assets/e776a1d4-617b-4eff-bce8-a07c3aad3599" />
